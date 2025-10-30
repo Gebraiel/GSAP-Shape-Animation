@@ -1,0 +1,41 @@
+body{
+    font-family: "Poppins";
+    min-height: 100vh;
+}
+h1{
+    font-family: "Playfair Display";
+}
+
+:root{
+    --color-orange:#f1785b;
+    --color-bismark:#446588;
+    --color-foam:#e4fcfc;
+    --color-aquaisland:#a4c9dc;
+}
+.text-bismark {
+    color: var(--color-bismark);
+}
+.bg-bismark {
+    background-color: var(--color-bismark);
+}
+
+.text-orange {
+    color: var(--color-orange);
+}
+.bg-orange {
+    background-color: var(--color-orange);
+}
+
+.text-aquaisland {
+    color: var(--color-aquaisland);
+}
+.bg-aquaisland {
+    background-color: var(--color-aquaisland);
+}
+
+.text-foam {
+    color: var(--color-foam);
+}
+.bg-foam {
+    background-color: var(--color-foam);
+}
